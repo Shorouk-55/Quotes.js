@@ -1,0 +1,16 @@
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: whitesmoke;
+    text-align: center;
+    background-color: rgb(84, 9, 218);
+}
+.press,
+#output{
+    font-family: 'Times New Roman', Times, serif;
+}
+#showQuote{
+    background-color: #5cc1f7;
+}
+#showQuote:hover{
+    background-color: #86f0f8;
+}
